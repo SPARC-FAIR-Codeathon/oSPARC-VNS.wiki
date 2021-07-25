@@ -42,7 +42,7 @@ The array json is specified using the following syntax:
     'carrier':{ // properties of electrode array (for input/planar-array):
       'c_len': x0 // length along nerve
       'c_wid': y0 // width perpendicular to nerve
-      'c_thickness': 0.8, // thickness of the insulator wall
+      'c_thickness': t0, // thickness of the insulator wall
       'c_radius': r0 // radius of the carrier corners 
    }
  },
