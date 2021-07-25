@@ -16,6 +16,7 @@ One major limitation of the current iteration of the mesher is that it will (pro
 this oSPARC module generates one output, `eidors-mesh.mat`
 
 This -v7 matfile contains an EIDORs object composed of the following variables: 
+
 -`nodes [n_nodes x 3 double]` : XYZ coordinates of each mesh node
 -`elems [n_elems x 4 uint32]` : node indices of each tetrahedral element of the mesh
 -`boundary [n_BT x 3 uint32]` : node indices of each triangular surface element of the mesh
