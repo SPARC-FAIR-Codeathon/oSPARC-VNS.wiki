@@ -1,7 +1,8 @@
 # How to use the web interface
 
+This shows the fundamentals for how to use the web interface. If you have any issues or experience buggy behaviour, please [submit an issue](https://github.com/SPARC-FAIR-Codeathon/oSPARC-VNS/issues/new/choose)
 
-
+# Model set-up
 
 
 
