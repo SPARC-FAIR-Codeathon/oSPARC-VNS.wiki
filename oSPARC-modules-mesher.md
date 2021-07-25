@@ -7,6 +7,10 @@ These files specify the array geometry, the source nerve anatomy, and any transl
 
 [/data/share/array/](https://github.com/SPARC-FAIR-Codeathon/oSPARC-VNS/tree/main/frontend/data/share/array) has several example files for different array designs, and users can use the front-end to compose new array files. 
 
+## Limitations
+
+One major limitation of the current iteration of the mesher is that it will (probably) fail for nerves which have multiple fascicle interiors within a single fascicle exterior; this is a current limitation of ViNERS which has not yet been fixed. 
+
 ## Outputs
 
 this oSPARC module generates one output, `eidors-mesh.mat`
