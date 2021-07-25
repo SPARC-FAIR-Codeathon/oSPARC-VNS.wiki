@@ -25,15 +25,15 @@ Using o²S²PARC, this project aims to build tools and example workflows to enab
 ![workflow](https://user-images.githubusercontent.com/63089004/126910461-b3c2c36a-7a74-410c-bb86-5435dcb72baa.png)
 
 ### Modules
-- [Peripheral Neural Interface Mesher](oSPARC modules mesher)
-- [EIDORS EM Solver](oSPARC modules EIDORS fields)
-- [Axon Population Generator](oSPARC modules Axon Populations)
-- [Extracellular Recording Simulator](oSPARC modules Recording)
+- [Peripheral Neural Interface Mesher](oSPARC-modules-mesher)
+- [EIDORS EM Solver](oSPARC-modules-EIDORS-fields)
+- [Axon Population Generator](oSPARC-modules-Axon-Populations)
+- [Extracellular Recording Simulator](oSPARC-modules-Recording)
 
 ### For Scientists
-- [Using the web interface](How to use the web interface)
-- [Simulation inputs](Simulation inputs)
-- [Simulation outputs](Simulation outputs)
+- [Using the web interface](How-to-use-the-web-interface)
+- [Simulation inputs](Simulation-inputs)
+- [Simulation outputs](Simulation-outputs)
 
 ### For Developers
 - [frontend](frontend-development-overview)
