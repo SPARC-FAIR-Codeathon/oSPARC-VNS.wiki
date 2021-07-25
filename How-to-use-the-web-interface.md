@@ -2,21 +2,24 @@
 
 This shows the fundamentals for how to use the web interface. If you have any issues or experience buggy behaviour, please [submit an issue](https://github.com/SPARC-FAIR-Codeathon/oSPARC-VNS/issues/new/choose)
 
-# Model set-up
+## Set up your simulation
+
+[[/images/frontend-setup.png|front end set up (screen capture)]]
 
 
 
 
 
 
+## View your simulation results
+
+Demo 1 here, 
+
+others coming "soon"
 
 
 
-
-
-
-
-### setting up a localhost for the web interface
+## setting up a localhost for the web interface
 
 #### First-time set-up:
 The web interface is build using Python and Dash. If you have not already done so, we recommend you download a package manager such as [Anaconda](https://www.anaconda.com/). This will install a number of Python utilities, including Anaconda Prompt, an enhanced command-line shell. You will also need to download [this git repository](https://github.com/SPARC-FAIR-Codeathon/oSPARC-VNS). 
