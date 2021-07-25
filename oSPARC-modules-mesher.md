@@ -7,12 +7,25 @@ These files specify the array geometry, the source nerve anatomy, and any transl
 
 [/data/share/array/](https://github.com/SPARC-FAIR-Codeathon/oSPARC-VNS/tree/main/frontend/data/share/array) has several example files for different array designs, and users can use the front-end to compose new array files. 
 
+## Limitations
+
+One major limitation of the current iteration of the mesher is that it will (probably) fail for nerves which have multiple fascicle interiors within a single fascicle exterior; this is a current limitation of ViNERS which has not yet been fixed. 
+
 ## Outputs
 
 this oSPARC module generates one output, `eidors-mesh.mat`
 
+This -v7 matfile contains an EIDORs object composed of the following variables: 
 
-
+- `nodes [n_nodes x 3 double]` : XYZ coordinates of each mesh node
+- `elems [n_elems x 4 uint32]` : node indices of each tetrahedral element of the mesh
+- `boundary [n_BT x 3 uint32]` : node indices of each triangular surface element of the mesh
+- `boundary_numbers [n_BT x 1 double], all ones`
+- `gnd_node [1]` : ignored as revised later.
+- `electrode [1 x n_electrodes struct]` : name, node indices, and contact impedance for each electrode
+- `solve, jacobian, system_mat, type` : `eidors_default` (ignored)
+- `object_name {n_objects x 1 cell of string}` : list of names for each mesh object (electrode, fascicle, domain, etc).
+- `object_id {n_objects x 1 cell of uint32}` : list of element indices for each mesh object, i.e. which elements make up this object? (see eidors mat_name, mat_indices)
 
 
 ## Array JSON syntax
