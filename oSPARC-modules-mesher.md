@@ -18,7 +18,7 @@ this oSPARC module generates one output, `eidors-mesh.mat`
 ## Array JSON syntax
 
 The array json is specified using the following syntax: 
-```json
+```js
 {'array':{
     'Name': '{{array-name}}', // array name
     'DOI': '{{reference-doi}}', // whence this design?
@@ -37,7 +37,7 @@ The array json is specified using the following syntax:
       'cuff_IDr': r0, // radius of the ID corners in mm
       'cuff_length': z0, // length of the cuff along the electrodes 
       'cuff_thickness': t0, // thickness of the insulator wall, should be >= insetDepth + max(ElectrodeDimensions[:,2])
-    }
+    },
 
     'carrier':{ // properties of electrode array (for input/planar-array):
       'c_len': x0 // length along nerve
@@ -66,10 +66,10 @@ Getting an array with a mix of different kinds of electrodes may take some exper
 
 ## Nerve JSON syntax
 
-```json
+```js
 { "nerve": {
     "xRotate": -5, // degrees
-    "xMove": [-1000,  -700], // µm
+    "xMove": [-1000,  -700], // µm (example)
     "zRange": 12, // mm, should match {'mesh':DomainSize[1]}
     "meshList": [ "Fascicle", "Epineurium" ], // remove 'Epineurium' to compute a mesh with fascicles only
     "MeshLengthFascicle": 0.05, // target size of mesh near nerve, mm
