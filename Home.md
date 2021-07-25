@@ -24,21 +24,24 @@ Using o²S²PARC, this project aims to build tools and example workflows to enab
 ### Conceptual workflow
 ![workflow](https://user-images.githubusercontent.com/63089004/126910461-b3c2c36a-7a74-410c-bb86-5435dcb72baa.png)
 
+### Modules
+- [Peripheral Neural Interface Mesher](oSPARC modules mesher)
+- [EIDORS EM Solver](oSPARC modules EIDORS fields)
+- [Axon Population Generator](oSPARC modules Axon Populations)
+- [Extracellular Recording Simulator](oSPARC modules Recording)
+
 ### For Scientists
-- [Using the web interface](link)
-- [Simulation inputs](link)
-- [Simulation outputs](link)
+- [Using the web interface](How to use the web interface)
+- [Simulation inputs](Simulation inputs)
+- [Simulation outputs](Simulation outputs)
 
 ### For Developers
-- [frontend](link)
-- [middle layer](link)
-- [oSPARC modules](link)
-
-
+- [frontend](frontend-development-overview)
+- [services](services-development-overview)
 
 ### Outcomes
 
 This project entailed deploying visceral nerve modelling work so that other researchers can utilize these models (and components from these models) to predict performance for new nerves and neural interfaces. The delivered model on o²S²PARC is modular, not monolithic: each component completes a common, discrete modelling task such as finite-element mesh generation from nerve cross-sections. By modularising this code, we hope to help other researchers save time and reduction of reduplication of effort. Our web front-end enables non-experts to construct models for new devices and nerves based on data uploaded to the SPARC DRC, expanding the accessibility of modelling work.
 
-For a detailed list of outcomes, see [outcomes](-/wiki/outcomes). 
+For a detailed list of outcomes, see [outcomes](outcomes). 
 
