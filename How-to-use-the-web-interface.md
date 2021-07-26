@@ -6,16 +6,20 @@ This shows the fundamentals for how to use the web interface. If you have any is
 
 [[/images/frontend-setup.png|front end set up (screen capture)]]
 
-
-
-
+1. Select a device from the "select a device" drop-down menus at the top left.
+2. Upload the nerve anatomy to simulate using the drag-and-drop on the top right.
+3. Use the x, y, and rotation sliders below the nerve anatomy drag-and-drop to position the nerve inside the array.
+4. Customise the array using the electrode configuration and/or electrode carrier menus on the bottom left.
+5. Select an axon population type from the menu on the right below the nerve position sliders
+6. Save your device configuration and nerve configuration.
+7. Select a simulation type (currently the viewer is only implemented for the "fields only" simulation result). 
+8. Optionally, enter an email address for your results to be emailed to (still to be implemented)
+9. Run model. This transfers the model configuration and nerve anatomy to oSPARC, where a mesh will be generated and solved for the electrical fields, an axon population for this nerve geometry will be generated, and (if selected) extracellular recordings will be generated. 
 
 
 ## View your simulation results
 
-Demo 1 here, 
-
-others coming "soon"
+Demo coming "soon".
 
 
 
