@@ -31,9 +31,7 @@ Using o²S²PARC, this project aims to build tools and example workflows to enab
 - [Extracellular Recording Simulator](oSPARC-modules-Recording)
 
 ### For Scientists
-- [Using the web interface](How-to-use-the-web-interface)
-- [Simulation inputs](Simulation-inputs)
-- [Simulation outputs](Simulation-outputs)
+- [How to use the web interface](How-to-use-the-web-interface)
 
 ### For Developers
 - [frontend](frontend-development-overview)
