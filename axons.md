@@ -6,7 +6,9 @@ oSPARC-vns uses customised models based on observed distributions of axon popula
 
 [[images/Pereyra_fig3.png]]
 
-reference: [Pereyra, Zhang, Schmidt, & Becker (1992)](https://pubmed.ncbi.nlm.nih.gov/1506849/)
+reference: [Pereyra, Zhang, Schmidt, & Becker (1992)](https://pubmed.ncbi.nlm.nih.gov/1506849/). 
+
+These were digitised and used to generate axon populations whose axon diameters and g-ratios followed this distribution. This are also where the default axons densities came from. 
 
 ## Myelinated axon model for afferent and efferent axons, adapted from [Gaines 2016](https://senselab.med.yale.edu/ModelDB/ShowModel?model=243841)
 
