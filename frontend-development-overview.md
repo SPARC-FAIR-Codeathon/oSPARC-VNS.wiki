@@ -23,7 +23,7 @@ The website can be run in -debug mode (`python page_setup.py` instead of `python
 ## `/frontend/app/data`
 
 - `/data/share/array` - pre-generated array geometries. The 'select a device' and 'select a device family' dropdowns are populated from the json files in this directory. See `index.json`. 
-- `/data/share/axons` - pre-simulated axon membrane current files for [module axon population](oSPARC-modules-axon-population) and `index.json` from which the drop-down in the web app is populated. 
+- `/data/share/axons` - pre-simulated axon membrane current files for [module axon population](oSPARC-modules-Axon-Populations) and `index.json` from which the drop-down in the web app is populated. 
 - `/data/u/{{user.id}}/{{session.id}}` - user- and session-specific data. This is where user data is uploaded: when the user saves or uploads a device json file, that device is saved to this directory. 
 
 The architecture that we have implemented uses the server filesystem to save the model input files which are used by oSPARC. 
