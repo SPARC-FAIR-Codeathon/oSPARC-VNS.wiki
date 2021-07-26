@@ -75,5 +75,3 @@ The following additional schemas are defined:
 </epoch>
 ```
 The division of data into epochs is optional. 
-
-In addition to the spike-time data, 
