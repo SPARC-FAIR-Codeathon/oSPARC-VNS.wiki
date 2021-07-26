@@ -36,6 +36,7 @@ Using o²S²PARC, this project aims to build tools and example workflows to enab
 ### For Developers
 - [frontend](frontend-development-overview)
 - [services](services-development-overview)
+- [the oSPARC API](oSPARC-API)
 
 ### Outcomes
 
