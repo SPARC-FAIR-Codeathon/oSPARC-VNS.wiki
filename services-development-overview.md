@@ -6,5 +6,5 @@ The middle layer was supposed to be a celery process which was initiated when th
 
 This is what the front-end gets from (and sends to) oSPARC: 
 
-[[ images / API-call-diagram ]]
+[[ images/oSPARC-drawing.png| a flowchart ]]
 
