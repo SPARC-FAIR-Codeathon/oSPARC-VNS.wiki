@@ -11,31 +11,37 @@ The default is to simulate 3 replicates at a population coherence setting of "1"
 
 - `flat[r1, ...]` : simulate time-stationary (Poisson) spiking, in imp/s/axon. 
 - `burst[b1,p1,w1, ...]` : simulate one or more epochs of bursts of spikes. `b1` is the 'maintained' rate, `p1` is the spike-rate at the peak of the burst, and `w1` is the width (FWHM) of the time-course of the activity burst. 
+- `[]_r#` : simulate a specified number of replicates instead of the default 3
+- `[]_c#` : simulate a specified intra-population spike-rate variation
 
-- `input.xml`
-
-
+More fine-grained control of the simulated population activity can be obtained by using an XML file to specify the spike-times and unit ids as follows: 
 
 ## Spike-time XML files
 
 An input spike-time file specifies the identity of each spike to an axon in a population. 
 The following is the most 'efficient' schema for storing spike-times:
 ```xml
-<epoch ...>    
-  <population id="..." ...>
-    <unit id="1">
-      -36.7667 -36.0667 -35.0000 -33.5333 ... 
-    </unit>
-    <unit id="2">
-    ...
-  </population>
-  <population id="..." ...>
-  ...
-</epoch>
-<epoch ...>    
-  <population id="..." ...>
-    <unit id="1">
+<spiketimes>
+  <configuration file="filename">
+    <parameter name="z_ref" value="0"/> <!-- where along axons are spike-times measured? -->
+    <parameter name="time_unit" value="ms"/>
+  </configuration>
+  <epoch ...>    
+    <population id="..." ...>
+      <unit id="1">
+        -36.7667 -36.0667 -35.0000 -33.5333 ... 
+      </unit>
+      <unit id="2">
       ...
+    </population>
+    <population id="..." ...>
+    ...
+  </epoch>
+  <epoch ...>    
+    <population id="..." ...>
+      <unit id="1">
+        ...
+</spiketimes>
 ```
 
 The following additional schemas are defined:
@@ -69,3 +75,5 @@ The following additional schemas are defined:
 </epoch>
 ```
 The division of data into epochs is optional. 
+
+In addition to the spike-time data, 
