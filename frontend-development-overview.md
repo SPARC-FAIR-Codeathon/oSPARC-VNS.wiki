@@ -1,6 +1,6 @@
 # Front-end
 
-The web front-end is written in python, using [Dash](https://plotly.com/dash/) as the underlying web framework. This framework is a lightweight framework for specifying single-page apps in Python using a small amount of code: HTML layout, CSS, and component callbacks (written in Python and interpreted by React.js under the hood) can all be written in Python in a small number of 
+The web front-end is written in python, using [Dash](https://plotly.com/dash/) as the underlying web framework. This framework is a lightweight framework for specifying single-page apps in Python using a small amount of code: HTML layout, CSS, and component callbacks (written in Python and interpreted by React.js under the hood) can all be written in Python. 
 
 The [git repository](https://github.com/SPARC-FAIR-Codeathon/oSPARC-VNS) has two key folders: `/frontend` and `/backend`. The backend folder contains all of the code and example model inputs and outputs for the modules deployed on oSPARC, and is not needed for the front-end to function. Inside of `/frontend` are two folders: `/app` (containing all of the python code for the Dash deployment) and `/data` (containing all of the 'common' data and user-uploaded data, as well as generated model outputs). The web-app uses the `data` directory and will create folders within this directory as needed. 
 
