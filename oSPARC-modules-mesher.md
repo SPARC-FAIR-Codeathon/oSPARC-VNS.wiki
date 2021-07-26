@@ -13,7 +13,7 @@ One major limitation of the current iteration of the mesher is that it will (pro
 
 ## Outputs
 
-this oSPARC module generates one output, `eidors-mesh.mat`
+this oSPARC module generates one output, `eidors-mesh.mat`, which is used by [module EIDORS EM solver](oSPARC-module-fields). 
 
 This -v7 matfile contains an EIDORs object composed of the following variables: 
 
