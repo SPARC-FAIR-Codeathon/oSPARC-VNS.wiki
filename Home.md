@@ -22,7 +22,7 @@ Using o²S²PARC, this project aims to build tools and example workflows to enab
 - and expand the library of neural interface device architectures to include human-relevant devices
 
 ### Conceptual workflow
-![workflow](https://user-images.githubusercontent.com/63089004/126910461-b3c2c36a-7a74-410c-bb86-5435dcb72baa.png)
+[[images/workflow2.png]]
 
 ### Modules
 - [Peripheral Neural Interface Mesher](oSPARC-modules-mesher)
